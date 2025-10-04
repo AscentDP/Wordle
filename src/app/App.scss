@@ -1,0 +1,117 @@
+.wordle-app {
+  min-height: 100vh;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1.042vw;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  background-color: #141414;
+  overflow: hidden;
+
+  @media (max-width: 845px) {
+    padding: 1.563vw;
+    justify-content: flex-start;
+  }
+
+  @media (max-width: 480px) {
+    padding: 2.083vw;
+  }
+}
+
+.app-title {
+  font-size: 2.604vw;
+  color: white;
+  margin: 0 0 1.563vw 0;
+  text-align: center;
+  line-height: 1.2;
+
+  @media (max-width: 768px) {
+    font-size: 3.646vw;
+    margin-bottom: 2.083vw;
+  }
+
+  @media (max-width: 480px) {
+    font-size: 4.688vw;
+    margin-bottom: 2.604vw;
+  }
+}
+
+.game-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2.083vw;
+  width: 100%;
+  max-width: 70vw;
+
+  @media (max-width: 1024px) {
+    flex-direction: column;
+    align-items: center;
+    gap: 1.563vw;
+    max-width: 80vw;
+  }
+
+  @media (max-width: 768px) {
+    max-width: 90vw;
+    gap: 2.083vw;
+  }
+
+  @media (max-width: 480px) {
+    max-width: 95vw;
+    gap: 2.604vw;
+  }
+}
+
+.game-board-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.417vw;
+
+  @media (max-width: 768px) {
+    gap: 0.521vw;
+  }
+
+  @media (max-width: 480px) {
+    gap: 0.625vw;
+  }
+
+  .row {
+    display: flex;
+    gap: 0.417vw;
+
+    @media (max-width: 768px) {
+      gap: 0.521vw;
+    }
+
+    @media (max-width: 480px) {
+      gap: 0.625vw;
+    }
+  }
+}
+
+@keyframes shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-0.417vw);
+  }
+  75% {
+    transform: translateX(0.417vw);
+  }
+}
+
+.shake {
+  animation: shake 0.5s ease-in-out;
+}
