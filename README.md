@@ -1,46 +1,64 @@
-# Getting Started with Create React App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+ ---
 
-## Available Scripts
+# 🎮 Wordly – A Modern Spin on Wordle
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 🌟 Inspiration
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+**Wordly** is inspired by the viral online game **Wordle**, which captured hearts worldwide with its simple yet addictive gameplay.
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+Like millions of others, I was fascinated by the addictive simplicity of Wordle — a five-letter guessing game that took over social media.
 
-### `npm test`
+But as clones and spin-offs began to appear online, many were overloaded with constant advertisements, pop-ups, and distractions that broke the smooth, focused experience that made the original so enjoyable.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+That frustration inspired me to build Wordly — an ad-free, open-source, and beautifully responsive clone crafted with React, TypeScript, and Tailwind CSS.
 
-### `npm run build`
+This wasn’t just a rebuild — it was a learning journey in designing smooth interactions, modular architecture, and elegant UI while staying true to the charm of the original Wordle.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+---
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## ⚙️ Tech Stack
 
-### `npm run eject`
+| Technology          | Purpose                                   |
+| ------------------- | ----------------------------------------- |
+| ⚛️ **React**        | UI Component Structure & State Management |
+| 🟦 **TypeScript**   | Type Safety & Code Reliability            |
+| 🎨 **Sassy CSS** | Rapid, Utility-first Styling                  |
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+---
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 💻 Running Wordly Locally
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+Clone the repository and get started instantly:
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+```bash
+# Clone the repo
+git clone https://github.com/AscentDP/Wordle.git
 
-## Learn More
+# Navigate into the project
+cd Wordle
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+# Install dependencies
+npm install
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+# Run locally
+npm run dev
+```
+
+Then open **[http://localhost:3000](http://localhost:3000)** to play Wordly on your browser 🎯
+
+---
+
+## ✨ Features
+
+* Interactive virtual keyboard
+* Animated cell reveals
+* Winning celebration popup
+* Invalid word validation
+* Mobile-friendly responsive UI
+* Simple, fast, and open-source
+
+---
